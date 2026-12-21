@@ -2,7 +2,7 @@
 
 `local-endpoint-run.txt` / `local-endpoint-report.json` — probe against a real (private, local)
 OpenAI-compatible inference endpoint, 5 real chat completions inside an already-paid local
-subscription, `--repeat 5 --cap 45`. Result: 5/200 OK, P50≈332ms, worst≈915ms, hangs=0,
+subscription, `--repeat 5 --cap 45`. Result: 5/200 OK, P50≈328ms, worst≈8214ms, hangs=0,
 recommended `request_timeout_ms=10000`.
 
 `hang-endpoint-run.txt` — a local socket server that accepts TCP connections but never replies
