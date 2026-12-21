@@ -37,8 +37,8 @@ python3 probe.py --targets targets.json --out report.json
 
 ```
 == 192.168.254.127:8080 (http://192.168.254.127:8080/v1)
-   GET /models    -> ok         17.1ms (HTTP 200)
-   chat x5        : answered=5 hangs=0 refused=0  P50=331.6 ms  worst=915.0 ms
+   GET /models    -> ok         16.1ms (HTTP 200)
+   chat x5        : answered=5 hangs=0 refused=0  P50=328.3 ms  worst=8214.2 ms
    codes: 200/ok, 200/ok, 200/ok, 200/ok, 200/ok
    honours client timeout: True
    RECOMMENDED timeout config (copy-paste):
@@ -52,7 +52,7 @@ A hanging endpoint (TCP accepts, never replies) is caught by the client cap and 
 `hangs`:
 
 ```
-== 127.0.0.1:59998 (http://127.0.0.1:59998/v1)
+== 127.0.0.1:59997 (http://127.0.0.1:59997/v1)
    GET /models    -> timeout    3007.5ms (HTTP None)
    chat x2        : answered=0 hangs=2 refused=0  P50=n/a ms  worst=n/a ms
    codes: -/timeout, -/timeout
