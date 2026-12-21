@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-21T11:00:23+0800",
+  "results": [
+    {
+      "name": "192.168.254.127:8080",
+      "base_url": "http://192.168.254.127:8080/v1",
+      "model": "qwen3.8-flash-next-iq3_s",
+      "steps": [
+        [
+          "GET /models",
+          "ok",
+          17.1,
+          200
+        ]
+      ],
+      "repeat": 5,
+      "p50_ms": 331.6,
+      "worst_ms": 915.0,
+      "hangs": 0,
+      "refused": 0,
+      "answered": 5,
+      "codes": [
+        "200/ok",
+        "200/ok",
+        "200/ok",
+        "200/ok",
+        "200/ok"
+      ],
+      "honours_client_timeout": true,
+      "recommended": {
+        "request_timeout_ms": 10000,
+        "retries": 2,
+        "backoff_base_ms": 3333,
+        "kill_switch": "abort run after 2 consecutive hangs"
+      }
+    }
+  ]
+}
