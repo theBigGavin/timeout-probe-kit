@@ -1,0 +1,10 @@
+== 192.168.254.127:8080 (http://192.168.254.127:8080/v1)
+   GET /models    -> ok         13.5ms (HTTP 200)
+   chat x5        : answered=5 hangs=0 refused=0  P50=348.5 ms  worst=4300.0 ms
+   codes: 200/ok, 200/ok, 200/ok, 200/ok, 200/ok
+   honours client timeout: True
+   RECOMMENDED timeout config (copy-paste):
+     request_timeout_ms = 10000
+     retries            = 2
+     backoff_base_ms    = 3333
+     kill_switch        = abort run after 2 consecutive hangs
