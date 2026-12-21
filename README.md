@@ -23,7 +23,7 @@ printed — safe to paste your shell history into a bug report.
 Multiple endpoints at once, with per-target config:
 
 ```bash
-python3 probe.py --targets targets.json --out report.json
+python3 probe.py --targets targets.json --json > report.json
 ```
 
 ```json
