@@ -1,0 +1,10 @@
+== 127.0.0.1:59998 (http://127.0.0.1:59998/v1)
+   GET /models    -> timeout    3007.5ms (HTTP None)
+   chat x2        : answered=0 hangs=2 refused=0  P50=n/a ms  worst=n/a ms
+   codes: -/timeout, -/timeout
+   honours client timeout: True
+   RECOMMENDED timeout config (copy-paste):
+     request_timeout_ms = 30000
+     retries            = 2
+     backoff_base_ms    = 10000
+     kill_switch        = abort run after 2 consecutive hangs
