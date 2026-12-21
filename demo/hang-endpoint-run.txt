@@ -1,5 +1,5 @@
-== 127.0.0.1:59998 (http://127.0.0.1:59998/v1)
-   GET /models    -> timeout    3007.5ms (HTTP None)
+== 127.0.0.1:59997 (http://127.0.0.1:59997/v1)
+   GET /models    -> timeout    3006.8ms (HTTP None)
    chat x2        : answered=0 hangs=2 refused=0  P50=n/a ms  worst=n/a ms
    codes: -/timeout, -/timeout
    honours client timeout: True
